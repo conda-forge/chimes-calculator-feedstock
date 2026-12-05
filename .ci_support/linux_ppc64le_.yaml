@@ -1,5 +1,9 @@
-cdt_name:
-- cos7
+DOCKER_PLATFORM:
+- linux/ppc64le
+c_stdlib:
+- sysroot
+c_stdlib_version:
+- '2.17'
 channel_sources:
 - conda-forge
 channel_targets:
@@ -7,13 +11,13 @@ channel_targets:
 cxx_compiler:
 - gxx
 cxx_compiler_version:
-- '9'
+- '15'
 docker_image:
-- quay.io/condaforge/linux-anvil-ppc64le
+- quay.io/condaforge/linux-anvil-ppc64le:alma10
 fortran_compiler:
 - gfortran
 fortran_compiler_version:
-- '9'
+- '15'
 target_platform:
 - linux-ppc64le
 zip_keys:
